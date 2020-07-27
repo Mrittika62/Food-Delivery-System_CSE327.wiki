@@ -1,0 +1,152 @@
+
+# Chapter 1
+Introduction
+  1.1 Purpose
+    In this time of the pandemic, the online food ordering system plays an important role to keep the restaurant business alive. With the improvement of technology,online food ordering systems are becoming a popular topic. That’s because they are serving the ever-increasing demand for convincing. Therefore, we are interested in making a food ordering system on the android platform. The objective of this project is to allow the customers to find out any kind of food from any restaurant. It will keep all the records of the customers such as their name,phone number, email, home address and the payment history. Also, the main purpose of this project is to develop a food ordering system that not only has a good visual representation of the menu but also which allows the restaurant owners to keep track of their orders and how much profit they are getting by the individual orders.
+
+  1.2 Intended Audience
+    Any (food organization) can record their customer’s information through this project. Here the intended audiences are our customers. In the manual system, we have to inscribe customers’ information by hand, which is time-consuming and quite a bit difficult to manage. However, with the busy life of any kind of customer, this system gives them a way to order their food from wherever they are. This project is the best way to manage and maintain all the information about the customers and also the restaurants.
+
+  1.3 Intended Use
+    Without any management system, it is difficult for any restaurant to keep track of all the customers’ information including phone number, home address etc.
+                 • In this project, customers can see different menus of different restaurants.
+                 • There will be a search panel where they can search for any kind of food by
+                   # the name of the food and also able to see the images and prices of the food.
+                 • They will have the option to select their desired quantity of the food and
+                   after selecting the amount they can add it to the cart function.
+                 • In the cart page the customers will see their order information and confirmation
+                   option.
+                 • After confirming the order the customers can see the current position of their
+                   delivery by GPS tracking.
+
+  1.4 Product Scope
+This project delivers an important tool for the modern world which ensures customer privacy and makes the food ordering system effortless and fast. An
+online ordering system for restaurants helps enhance the customer-restaurant relationship by providing end to end Customer Relationship Management (CRM) system. It provides a complete sales dashboard with information about new/active/canceled orders, lifetime sales details, etc.
+
+Chapter 2
+Overall Description
+
+  2.1 User Classes and Characteristics
+   
+       Physical actors:
+
+       Primary User(Customer)-Here customer is the primary user.Customer can use this application in order to order food through online and they will have a bill record with the date and time of the order. 
+       Secondary user(Admin)– The Admin will keep track of all the information.
+Admin also will provide license copies to the restaurants owners. In short admin will maintain the app and keep the app working smoothly by following the code of conducts.
+       Owner of the restaurants- It can be a primary user or a secondary user. Owner of restaurant can be a primary actor as the admin of the system can
+access all the information of the the owner of the restaurants. And secondary user because owner of the restaurant can update the food items and price and they can also record the customer’s order list.
+
+     System actors: Server and Database– The Server will help connect with the database and the database will store data.
+
+  2.2 User Needs
+     • All the customers need to have a phone number, name and password for the registration.
+     • Customer can see the restaurant’s name with their food menu that is available or not.
+     • Customer can see the order progress within the time.
+     • They can also see the food offers of the restaurant.
+     • Customer will get a confirmation notification of the order to their phone number.
+     • Customer can also give a review of the food.
+
+  2.3 Operating Environment
+      Operating environment for the food delivery system is as listed below-
+               • Operating System: Android
+               • Database: Fire-base
+               • IDE: Android Studio
+               • Space: Minimum of 500MB
+               • Ram: Minimum 4GB
+
+  2.4 Constraints
+    We have hardware and Software requirements for the software. We need android studio to develop this android app. AI and Database may be needed for the application. If RAM is less than 4GB then it takes a lot of time run our application. App security will be maintained by the developers.
+
+  2.5 Assumptions
+        • Users will be Bangladeshi inhabitant.
+        • Users will have basic understanding in English.
+        • Users will carry devices that are compatible with software.
+        • Users will have fair connection of internet.
+
+Chapter 3
+Requirements
+3.1 Functional Requirements
+        We have two types of users-
+               1. Customers
+               2. Restaurant owners
+ 1. Function: Registration
+    Actor: Customer, Restaurant owner
+    As a user
+    First I have to register to the site. Then I can see the menu page and order food from the system as a customer
+    If I am a restaurant owner then i have to register in order to conduct my business.
+   Confirmation/Acceptance:
+     • User have to put their phone number, name and password for registration.
+     • In case of restaurant owners they have to provide TIN number to get business license provided by the admins.
+     • If the phone number is not accurate then an alert box will pop up.
+     • If the TIN number is invalid an alert box will pop up.
+     • After their registration if they try to register again with the same phone number then an alert box will pop up and it will notified that “already
+       registered”.
+     • If the registration have done perfectly then user can see the main page of the application with a notification that “successfully registered”.
+
+ 2. Function: Search food
+    Actor: Customer
+    As a user
+    I want to search for food.So that, it will be faster and easier for me to get what i want.
+   Confirmation/Acceptance:
+     • User have to put the name of the food or the category to the search function.
+     • If the food item is not available it will show “Unavailable” otherwise user can order their food.
+
+ 3. Function: Order Food
+    Actor: Customer
+    As a user
+    I want to order food. So that,I don’t have to go anywhere, I can eat it from my own.
+   Confirmation/Acceptance:
+     • User have to select the food item what they want and they can also seethe price of the food with image.
+     • If they want to order many food items there will also be add to cart function through which user can order easily by adding them to the cart.
+     • User can also increase the quantity of the food with updated price.
+
+ 4. Function: Update and delete
+    Actor: Restaurant owner
+    As a user
+    I want to update or delete the items of the food.So that, the customers can see the new items to the food list.
+   Confirmation/Acceptance:
+     • User have to capture the image and upload it into the application system, then it will show "updated".
+     • User have to select item which they want to delete,after deleted the item it will show "deleted".
+     • When the user update or delete any item it will also update the database.
+
+ 5. Function: Rating
+    Actor:Customer
+    As a user
+    I want to rate the foods that I have ordered as well as the restaurants that i have ordered foods from. So that, I can let other people know about the actual quality of the restaurants and foods they serve.
+   Confirmation/Acceptance:
+     • Customers can give feedback about the restaurants based on the services the restaurants provide.
+     • Customers can review by rating as well as they can add comments if they want to.
+     • Restaurant owners do not have permission to delete the comments or change the ratings.
+
+ 6. Function:Payment
+    Actor:Customer
+    As a user
+    I have to pay the bills for the foods and services I receive from the restaurants.
+   Confirmation/Acceptance:
+     • Customers can pay for the foods online or they can pay upon delivery with cash.
+     • Customers can pay for the foods online or they can pay upon delivery with cash.
+     • In case of offline payment, the customer must pay to the delivery person with cash.
+
+3.2 Non Functional Requirements
+   Apart from the various functional requirements, the software requires some non functional requirements too. Such as-
+    • Sign-Up Issues:
+         * The user name must contain at least four characters.
+         * Same goes for the password.
+         * These fields cannot be left empty.
+    • Performance Requirements:
+         * The app is expected to run smoothly on Android Kitkat and above versions of Android.
+         * The product needs to be fast while generating results from the search section.
+    • Quality:
+         * Image processing needs to be as efficient and smooth as possible.
+         * Overall responding will be swift as well and will not get hanged if heavy traffic of order is placed.
+    • Security:
+         * The system shall use secure sockets in all transactions that include any confidential customer information.
+         * The system shall not leak any information regarding customers.
+         * The system shall not try to use other apps from customers’ mobile to gather information about customers.
+    • Safety:
+         * Stored data of system shall not be damaged or lost.
+         * Data will be kept private.
+Appendices
+
+Appendix A
+Glossary

@@ -1,6 +1,6 @@
 
 # Chapter 1
-Introduction
+## Introduction
   1.1 Purpose
     In this time of the pandemic, the online food ordering system plays an important role to keep the restaurant business alive. With the improvement of technology,online food ordering systems are becoming a popular topic. That’s because they are serving the ever-increasing demand for convincing. Therefore, we are interested in making a food ordering system on the android platform. The objective of this project is to allow the customers to find out any kind of food from any restaurant. It will keep all the records of the customers such as their name,phone number, email, home address and the payment history. Also, the main purpose of this project is to develop a food ordering system that not only has a good visual representation of the menu but also which allows the restaurant owners to keep track of their orders and how much profit they are getting by the individual orders.
 
@@ -23,8 +23,8 @@ Introduction
 This project delivers an important tool for the modern world which ensures customer privacy and makes the food ordering system effortless and fast. An
 online ordering system for restaurants helps enhance the customer-restaurant relationship by providing end to end Customer Relationship Management (CRM) system. It provides a complete sales dashboard with information about new/active/canceled orders, lifetime sales details, etc.
 
-Chapter 2
-Overall Description
+# Chapter 2
+## Overall Description
 
   2.1 User Classes and Characteristics
    
@@ -63,8 +63,8 @@ access all the information of the the owner of the restaurants. And secondary us
         • Users will carry devices that are compatible with software.
         • Users will have fair connection of internet.
 
-Chapter 3
-Requirements
+# Chapter 3
+## Requirements
 3.1 Functional Requirements
         We have two types of users-
                1. Customers

@@ -8,12 +8,12 @@
     Any (food organization) can record their customer’s information through this project. Here the intended audiences are our customers. In the manual system, we have to inscribe customers’ information by hand, which is time-consuming and quite a bit difficult to manage. However, with the busy life of any kind of customer, this system gives them a way to order their food from wherever they are. This project is the best way to manage and maintain all the information about the customers and also the restaurants.
 
   **1.3** Intended Use
-    Without any management system, it is difficult for any restaurant to keep track of all the customers’ information including phone number, home address etc.
- • In this project, customers can see different menus of different restaurants.
- • There will be a search panel where they can search for any kind of food by the name of the food and also able to see the images and prices of the food.
- • They will have the option to select their desired quantity of the food and after selecting the amount they can add it to the cart function.
-• In the cart page the customers will see their order information and confirmation option.\
-• After confirming the order the customers can see the current position of their delivery by GPS tracking.
+   ### Without any management system, it is difficult for any restaurant to keep track of all the customers’ information including phone number, home address etc.
+#### • In this project, customers can see different menus of different restaurants.
+#### • There will be a search panel where they can search for any kind of food by the name of the food and also able to see the images and prices of the food.
+ ####• They will have the option to select their desired quantity of the food and after selecting the amount they can add it to the cart function.
+####• In the cart page the customers will see their order information and confirmation option.\
+####• After confirming the order the customers can see the current position of their delivery by GPS tracking.
 
   **1.4** Product Scope
 This project delivers an important tool for the modern world which ensures customer privacy and makes the food ordering system effortless and fast. An

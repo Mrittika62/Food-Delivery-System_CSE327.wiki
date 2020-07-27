@@ -1,13 +1,13 @@
 
 # Chapter 1
 ## Introduction
-  1.1 Purpose
+  **1.1** Purpose
     In this time of the pandemic, the online food ordering system plays an important role to keep the restaurant business alive. With the improvement of technology,online food ordering systems are becoming a popular topic. That’s because they are serving the ever-increasing demand for convincing. Therefore, we are interested in making a food ordering system on the android platform. The objective of this project is to allow the customers to find out any kind of food from any restaurant. It will keep all the records of the customers such as their name,phone number, email, home address and the payment history. Also, the main purpose of this project is to develop a food ordering system that not only has a good visual representation of the menu but also which allows the restaurant owners to keep track of their orders and how much profit they are getting by the individual orders.
 
-  1.2 Intended Audience
+  **1.2** Intended Audience
     Any (food organization) can record their customer’s information through this project. Here the intended audiences are our customers. In the manual system, we have to inscribe customers’ information by hand, which is time-consuming and quite a bit difficult to manage. However, with the busy life of any kind of customer, this system gives them a way to order their food from wherever they are. This project is the best way to manage and maintain all the information about the customers and also the restaurants.
 
-  1.3 Intended Use
+  **1.3** Intended Use
     Without any management system, it is difficult for any restaurant to keep track of all the customers’ information including phone number, home address etc.
                  • In this project, customers can see different menus of different restaurants.
                  • There will be a search panel where they can search for any kind of food by
@@ -19,14 +19,14 @@
                  • After confirming the order the customers can see the current position of their
                    delivery by GPS tracking.
 
-  1.4 Product Scope
+  **1.4** Product Scope
 This project delivers an important tool for the modern world which ensures customer privacy and makes the food ordering system effortless and fast. An
 online ordering system for restaurants helps enhance the customer-restaurant relationship by providing end to end Customer Relationship Management (CRM) system. It provides a complete sales dashboard with information about new/active/canceled orders, lifetime sales details, etc.
 
 # Chapter 2
 ## Overall Description
 
-  2.1 User Classes and Characteristics
+  **2.1** User Classes and Characteristics
    
        Physical actors:
 
@@ -38,7 +38,7 @@ access all the information of the the owner of the restaurants. And secondary us
 
      System actors: Server and Database– The Server will help connect with the database and the database will store data.
 
-  2.2 User Needs
+  **2.2** User Needs
      • All the customers need to have a phone number, name and password for the registration.
      • Customer can see the restaurant’s name with their food menu that is available or not.
      • Customer can see the order progress within the time.
@@ -46,7 +46,7 @@ access all the information of the the owner of the restaurants. And secondary us
      • Customer will get a confirmation notification of the order to their phone number.
      • Customer can also give a review of the food.
 
-  2.3 Operating Environment
+  **2.3** Operating Environment
       Operating environment for the food delivery system is as listed below-
                • Operating System: Android
                • Database: Fire-base
@@ -54,10 +54,10 @@ access all the information of the the owner of the restaurants. And secondary us
                • Space: Minimum of 500MB
                • Ram: Minimum 4GB
 
-  2.4 Constraints
+  **2.4** Constraints
     We have hardware and Software requirements for the software. We need android studio to develop this android app. AI and Database may be needed for the application. If RAM is less than 4GB then it takes a lot of time run our application. App security will be maintained by the developers.
 
-  2.5 Assumptions
+  **2.5** Assumptions
         • Users will be Bangladeshi inhabitant.
         • Users will have basic understanding in English.
         • Users will carry devices that are compatible with software.
@@ -65,7 +65,7 @@ access all the information of the the owner of the restaurants. And secondary us
 
 # Chapter 3
 ## Requirements
-3.1 Functional Requirements
+**3.1** Functional Requirements
         We have two types of users-
                1. Customers
                2. Restaurant owners
@@ -127,7 +127,7 @@ access all the information of the the owner of the restaurants. And secondary us
      • Customers can pay for the foods online or they can pay upon delivery with cash.
      • In case of offline payment, the customer must pay to the delivery person with cash.
 
-3.2 Non Functional Requirements
+**3.2** Non Functional Requirements
    Apart from the various functional requirements, the software requires some non functional requirements too. Such as-
     • Sign-Up Issues:
          * The user name must contain at least four characters.

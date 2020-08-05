@@ -132,20 +132,20 @@ Apart from the various functional requirements, the software requires some non f
 **Sign-Up Issues:**
   * The user name must contain at least four characters.
   * Same goes for the password.
-  * These fields cannot be left empty.\
+  * These fields cannot be left empty.
 
 **Performance Requirements:**
   * The app is expected to run smoothly on Android Kitkat and above versions of Android.
-  * The product needs to be fast while generating results from the search section.\
+  * The product needs to be fast while generating results from the search section.
 
 **Quality:**
   * Image processing needs to be as efficient and smooth as possible.
-  * Overall responding will be swift as well and will not get hanged if heavy traffic of order is placed.\
+  * Overall responding will be swift as well and will not get hanged if heavy traffic of order is placed.
 
 **Security:**
   * The system shall use secure sockets in all transactions that include any confidential customer information.
   * The system shall not leak any information regarding customers.
-  * The system shall not try to use other apps from customers’ mobile to gather information about customers.\
+  * The system shall not try to use other apps from customers’ mobile to gather information about customers.
 
 **Safety:**
   * Stored data of system shall not be damaged or lost.

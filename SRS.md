@@ -69,6 +69,7 @@ First I have to register to the site. Then I can see the menu page and order foo
 If I am a restaurant owner then i have to register in order to conduct my business.\
 **Confirmation/Acceptance:**
    * User have to put their phone number, name and password for registration.
+   * During the process of registration a customer will receive an OTP on his/her phone. This verifies whether the number is correct or not.
    * In case of restaurant owners they have to provide TIN number to get business license provided by the admins.
    * If the phone number is not accurate then an alert box will pop up.
    * If the TIN number is invalid an alert box will pop up.
@@ -82,6 +83,8 @@ I want to search for food.So that, it will be faster and easier for me to get wh
 **Confirmation/Acceptance:**
    * User have to put the name of the food or the category to the search function.
    * If the food item is not available it will show “Unavailable” otherwise user can order their food.
+   * There will be alternatives for the search food item if the food is not available. Example: If customer search Biriyani there will be more items related to biriyani like morog polao or ilish polao.
+   * There will be ingredients choosing option like ( Coffee: With sugar or Without sugar) .
 
 **3. Function:** Order Food\
 **Actor:** Customer\
@@ -91,6 +94,8 @@ I want to order food. So that,I don’t have to go anywhere, I can eat it from m
    * User have to select the food item what they want and they can also seethe price of the food with image.
    * If they want to order many food items there will also be add to cart function through which user can order easily by adding them to the cart.
    * User can also increase the quantity of the food with updated price.
+   * There will be discount for the regular customers(those who bought an item 10 times).
+   *The customers will receive points if he/she buys more than 1000 taka. At some point the addition of all the bonuses will bring out discounts to the customer.
 
 **4. Function:** Update and delete\
 **Actor:** Restaurant owner\
@@ -100,7 +105,8 @@ I want to update or delete the items of the food.So that, the customers can see 
    * User have to capture the image and upload it into the application system, then it will show "updated".
    * User have to select item which they want to delete,after deleted the item it will show "deleted".
    * When the user update or delete any item it will also update the database.
-
+   * Owner can also archive some items for future use depends on the food demand without deleting that them.
+  
 **5. Function:** Rating\
 **Actor:** Customer\
 As a user\

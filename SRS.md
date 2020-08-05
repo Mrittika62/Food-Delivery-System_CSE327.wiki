@@ -108,7 +108,7 @@ I want to rate the foods that I have ordered as well as the restaurants that i h
 **Confirmation/Acceptance:**
    * Customers can give feedback about the restaurants based on the services the restaurants provide.
    * Customers can give feedback by rating as well as they can add comments if they want to.
-   *Customers can also rate and leave comments on the foods severally. 
+   * Customers can also rate and leave comments on the foods severally. 
    * Restaurant owners do not have permission to delete the comments or change the ratings.
    
 

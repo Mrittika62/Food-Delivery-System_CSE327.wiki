@@ -107,8 +107,10 @@ As a user\
 I want to rate the foods that I have ordered as well as the restaurants that i have ordered foods from. So that, I can let other people know about the actual quality of the restaurants and foods they serve.\
 **Confirmation/Acceptance:**
    * Customers can give feedback about the restaurants based on the services the restaurants provide.
-   * Customers can review by rating as well as they can add comments if they want to.
+   * Customers can give feedback by rating as well as they can add comments if they want to.
+   *Customers can also rate and leave comments on the foods severally. 
    * Restaurant owners do not have permission to delete the comments or change the ratings.
+   
 
 **6. Function:** Payment\
 **Actor:** Customer\
@@ -116,8 +118,8 @@ As a user\
 I have to pay the bills for the foods and services I receive from the restaurants.\
 **Confirmation/Acceptance:**
    * Customers can pay for the foods online or they can pay upon delivery with cash.
-   * Customers can pay for the foods online or they can pay upon delivery with cash.
    * In case of offline payment, the customer must pay to the delivery person with cash.
+   * If the credit card that the customer uses to pay bills does not have sufficient balance then the customer can pay the rest of the bills upon delivery with cash. 
 
 ### 3.2 Non Functional Requirements
 Apart from the various functional requirements, the software requires some non functional requirements too. Such as-\

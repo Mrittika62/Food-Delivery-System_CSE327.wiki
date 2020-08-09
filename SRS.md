@@ -1,4 +1,39 @@
-**FOOD DELIVERY SYSTEM**
+> > > **Software Requirements Specification for**\
+> > > Food Delivery System\
+> > > **Prepared by** \
+> > > 1.Samiha Samsi(1610652042)\
+> > > 2.Anika Tahasin Opsora(1620197042)\
+> > > 3.Mrittika Sarker(1631473042)\
+> > > **North South University, Bangladesh**\
+> > > Software Engineering\
+> > > Software Requirements Specification\
+> > > **Submitted To**\
+> > >**Md.Mushfique Anwar**\
+> > > 25.07.2020
+
+
+**Contents**\
+**Revision History 1**\
+**1 Introduction 2**\
+1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2\
+1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2\
+1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3\
+1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3\
+**2 Overall Description 4**\
+2.1 User Classes and Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4\
+2.2 User Needs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4\
+2.3 Operating Environment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5\
+2.4 Constraints . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5\
+2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5\
+**3 Requirements 6**\
+3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6\
+3.2 Non Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8\
+**Appendices 10**\
+**A Glossary 11**
+
+
+
+
 # Chapter 1
 ## Introduction
   ### 1.1 Purpose: 

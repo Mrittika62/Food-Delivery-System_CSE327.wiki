@@ -1,1 +1,1 @@
-Here is the first Agenda:[Agenda 1](https://slack-files.com/files-pri-safe/T016WM59P63-F0183GQRX63/meeting_agenda_2.pdf?c=1596993116-af56a3c6420b19f0)
+Here is the first Agenda:[Agenda 1](https://github.com/Mrittika62/Food-Delivery-System_CSE327/blob/master/Meeting%20Agenda%202.pdf)

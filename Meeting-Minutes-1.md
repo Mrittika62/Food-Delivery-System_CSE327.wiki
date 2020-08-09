@@ -1,1 +1,1 @@
-Our very first [Meeting Minutes]https://slack-files.com/files-pri-safe/T016WM59P63-F018BJSA5QE/meeting_minutes_1.pdf?c=1596994591-ef4dd381757a12ee
+Our very first [Meeting Minutes](https://slack-files.com/files-pri-safe/T016WM59P63-F018BJSA5QE/meeting_minutes_1.pdf?c=1596994591-ef4dd381757a12ee)

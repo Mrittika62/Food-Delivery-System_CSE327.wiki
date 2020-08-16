@@ -209,6 +209,45 @@ I have to pay the bills for the foods and services I receive from the restaurant
 2. Unsuccessful: a) Buffering for slow connection.\
                            b) Stay in the same page showing error message.
 
+**3.Tittle:** Add to cart\
+**Actor:** Customer\
+**Scenario:** 
+1. User have to select the food item what they want and they can also see the price of the food with image.
+2. If they want to order many food items there will also be add to cart function through which user can order easily by adding them to the cart.
+3. User can also increase the quantity of the food with updated price.
+
+**Exception:**
+1. No item have been selected.
+
+**Precondition:**
+1. Customer have to add food to the cart.
+
+**Post Condition:**
+1. successful: a)Item successfully added to cart.
+ b)No item added to cart.
+3. Stay in same page showing error message.
+
+**4.Tittle:** Update and delete\
+**Actor:** Restaurant owner 
+
+**Scenario:** 
+1. Admin can update or delete the image of the food from the system. 
+
+**Exception:**
+1. Page not found.
+2. No database connection.
+3. Stay in the same page if possible.
+
+**Precondition:**
+1. Admin must be accessed the URL of update or delete food item from the application.
+                
+**Post Condition:**
+1. Successful:a)Item updated.\
+b)Item deleted.
+2. Stay in same page showing error message.
+
+
+
 ### 3.2 Non Functional Requirements
 Apart from the various functional requirements, the software requires some non functional requirements too. Such as-\
 **Sign-Up Issues:**

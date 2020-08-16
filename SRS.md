@@ -162,6 +162,53 @@ I have to pay the bills for the foods and services I receive from the restaurant
    * In case of offline payment, the customer must pay to the delivery person with cash.
    * If the credit card that the customer uses to pay bills does not have sufficient balance then the customer can pay the rest of the bills upon delivery with cash. 
 
+**USE CASE DETAILS**\
+**1.Title:** Registration\
+**Actor:** Customer\
+ **Scenario:**
+1. User have to put their phone number, name and password for registration.
+2. User will get confirmation message after registration on their phone number.
+3. If the phone number is not accurate then an alert box will pop up.
+4. Unregistered Users can’t go for ordering.
+5. After their registration if they try to register again with the same phone number then an alert box will pop up.
+6. If the registration have done perfectly then user can see the main page of the application.
+        
+**Exception:**
+1. No database connection.
+2. Required page not found.
+3. Invalid phone number
+
+**Precondition:**
+1. User has to download the app.
+
+**Post Condition:** 
+1. Successful: Customer successfully registered.
+2. Unsuccessful: a) Stay in same page don't create any failure message or correction message.\
+                            b) Staying the same page if possible
+
+
+
+**2.Title:** Search food \
+**Actor:** Customer  
+**Scenario:**
+1. User have to put the name of the food or the category to the search function.
+2. If the food item is not available it will show “Unavailable” otherwise user can order their food.
+3. User can see the related food item if the search food item is not available. Example: Search for Biriyani (Unavailable), So related food ilish polao, bhuna khichuri will show.
+
+**Exception:**
+1. No database connection.
+2. Item not found.
+3. Stay in the same page if possible.
+
+
+**Precondition:**
+1. Customer have to select the food item.
+
+**Post Condition:**
+1. Successful: a) Searched food item have been found successfully.
+2. Unsuccessful: a) Buffering for slow connection.\
+                           b) Stay in the same page showing error message.
+
 ### 3.2 Non Functional Requirements
 Apart from the various functional requirements, the software requires some non functional requirements too. Such as-\
 **Sign-Up Issues:**

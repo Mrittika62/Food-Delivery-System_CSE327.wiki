@@ -247,6 +247,56 @@ b)Item deleted.
 2. Stay in same page showing error message.
 
 
+**5.Title:** Rating\
+**Actor:** Customer\
+ **Scenario:**
+1. Gives feedback about restaurant services and food qualities by rating from 1 star (poor performance) to 4 stars (excellent performance).
+2. Adds comments and suggestions as part of feedback if they want to.
+3. Once feedback is submitted, it cannot be changed by anyone except the customer him/herself.
+        
+**Exception:**
+1. No database connection.
+2. Required page not found.
+
+**Precondition:**
+1. Customer has to order food.
+2. No hateful comments are allowed.
+
+**Post Condition:** 
+1. Feedback submitted successfully.
+2. Buffering for the slow connection.
+3. Stay on the same page, if possible.
+
+
+
+**6.Title:** Payment\
+**Actor:** Customer\
+ **Scenario:**
+1. Checkouts selected food items.
+2. Reviews order details.
+3. Confirms delivery place.
+4. Confirms order.
+        
+**Exception:**
+1. No database connection.
+2. Required page not found.
+3. Address too short.
+
+**Precondition:**
+1. In case of online payment, provides card information.
+1. No order will be placed under 50 taka.
+
+**Post Condition:**
+1. Successful:   \* Payment is made successfully.\
+                 * Redirects to receipt. 
+
+2. Unsuccessful: 
+a) Invalid card information. 
+                            
+b) Stay on the same page do not create any failure message or correction message.
+                           
+c) Staying the same page if possible
+
 
 ### 3.2 Non Functional Requirements
 Apart from the various functional requirements, the software requires some non functional requirements too. Such as-\

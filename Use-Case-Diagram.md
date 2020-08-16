@@ -1,2 +1,1 @@
-[Use Case Diagram](https://app.lucidchart.com/invitations/accept/75c0e7b9-e17c-4226-8fce-a0eb4deae3ae)\
-[USE CASE DIAGRAM 2](https://online.visual-paradigm.com/w/qqmehcsy/diagrams/#LUsr%20Case%20FDS.vpd)
+![Use case diagram](https://github.com/Mrittika62/Food-Delivery-System_CSE327/blob/master/Use%20Case%20Diagram.PNG)

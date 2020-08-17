@@ -1,1 +1,1 @@
-[UI Draft Images] (https://github.com/Mrittika62/Food-Delivery-System_CSE327/blob/master/UI%20Draft.pdf)
+[UI Draft](https://github.com/Mrittika62/Food-Delivery-System_CSE327/blob/master/UI%20Draft.pdf)

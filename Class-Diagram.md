@@ -1,0 +1,1 @@
+[Class Diagram](https://app.lucidchart.com/invitations/accept/90a7626c-7791-4850-b3d4-4cfdeb9a7b2f)

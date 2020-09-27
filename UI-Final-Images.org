@@ -1,1 +1,0 @@
-[[E/AndroidRuntime: FATAL EXCEPTION: main     Process: com.example.eu, PID: 26020]]
